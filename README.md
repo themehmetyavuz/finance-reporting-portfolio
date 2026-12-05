@@ -35,7 +35,7 @@
 `Finansal Raporlama` `Nakit Akışı Yönetimi` `Bütçe Yönetimi` `Finansal Analiz` `Muhasebe` `Kredi/Borç Yönetimi` `Bankacılık İşlemleri` `SGK/Vergi İşlemleri` `İthalat Maliyet Yönetimi` `Stok Değerleme` `Süreç İyileştirme` `Proje Yönetimi`
 
 **Araçlar & Yazılım**  
-`MS Office` `Google Workspace` `CRM Sistemleri` `ERP (Logo, Zirve)`
+`MS Office` `Google Workspace` `CRM Sistemleri` `ERP (Zirve)`
 
 ---
 
