@@ -84,7 +84,7 @@
 - **E-posta:** mehmet.yavuzz@outlook.com
 - **LinkedIn:** [linkedin.com/in/themehmetyavuz](https://linkedin.com/in/themehmetyavuz)
 - **GitHub:** [github.com/themehmetyavuz](https://github.com/themehmetyavuz)
-- **Konum:** Bursa, Türkiye — Hybrid / İstanbul / Remote açık
+- **Konum:** Bursa, Türkiye — Hybrid / Remote açık
 
 ---
 
